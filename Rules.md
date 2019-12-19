@@ -3,7 +3,8 @@
 1. Be respectful and friendly
 2. Complete assignments on time and attend meetings consistently 
 3. Communicate any questions and concerns with leads
-4. Have fun! 
+4. Have fun!
+5. Be safe 
 ## Github Rules
 1. Use project board for outstanding tasks. If a new assignment comes up, add it to the project board under the correct category. All assignments, along with a timeline and priority, should appear on the board.
 2. Use issues page in order to track progress. All problems currently being worked on should have their own thread.
