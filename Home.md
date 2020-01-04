@@ -71,4 +71,4 @@ It's successfully been used at competitions before.
 ## Git
 Everyone needs a basic understanding of how git works.
 We'll be using a modified version of git-flow that works best for our team.
-More info in the [docs/git.md](docs/git.md) file. 
+More info in the [git](git.md) page. 
