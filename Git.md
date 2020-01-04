@@ -42,4 +42,4 @@ This is the time to create a new *pull request*. A pull request, or PR for short
 
 You want to make a draft, not a full request, if you aren't done with your code yet. You should always make the pr after your first commit, and you really shouldn't be done after just one commit, most of the time.
 
-![click the drop down and then "mark as draft"](wiki/res/open-as-draft.jpg)
+![click the drop down and then "mark as draft"](res/open-as-draft.jpg)
