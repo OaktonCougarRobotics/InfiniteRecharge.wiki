@@ -38,4 +38,8 @@ feature-A:                      \->[e]
 We made a new branch, `feature-A`, and added one commit to it, [e].
 Now, `master` and `feature-A` are different - but that's ok! That's good, even.
 
-This is the time to create a new *pull request*. A pull request, or PR for short, is basicly a request for your code to be merged back into the `master` branch. Opening it as soon as you start the feature TODO 
+This is the time to create a new *pull request*. A pull request, or PR for short, is basicly a request for your code to be merged back into the `master` branch. You should open it a draft as soon as possible.
+
+You want to make a draft, not a full request, if you aren't done with your code yet. You should always make the pr after your first commit, and you really shouldn't be done after just one commit, most of the time.
+
+![click the drop down and then "mark as draft"](wiki/res/open-as-draft.jpg)
