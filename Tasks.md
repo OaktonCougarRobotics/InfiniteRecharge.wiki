@@ -33,4 +33,20 @@
 - Has specifically named methods to make calling code look nice
 - Not a Subsystem
 ## Util
-- Robot ID manager
+#### Robot ID manager
+- MAC -> motor IDs
+#### Persistent Storage
+- Uses a human-readable file that's checked into git
+- 
+## Teleop
+- OI
+  - Has buttons and mappings, but no functionality
+## Auto
+- Uses control code to drive the robot
+- Should be as configurable as possible
+## Cob
+- Needs to have important telemetry data
+- "Testing" and "Competition" Modes?
+- Large visual cues
+- Controls auto
+## 
