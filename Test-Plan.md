@@ -1,7 +1,7 @@
-FRC 623 Test Plan                    Date:  1/24             Release: 
-1 Setup
-Have operator of STOP (space bar) ready and at the keyboard
-Hardware
+# FRC 623 Test Plan                    Date:  1/24             Release: 
+## 1 Setup
+## Have operator of STOP (space bar) ready and at the keyboard
+### Hardware
 ## * Limit switches plugged in
 ## * Fresh Battery
 ## * BeagleBone Plugged in
@@ -10,7 +10,7 @@ Hardware
 ## * Handles on robot to help move easily by hand
 ## * ButtonBoard Plugged into Driver’s Station
 ## * JoyStick plugged in
-Software
+### Software
 ## * BeagleBone On
 ## * Roborio on
 ## *  Labeled code ready to build and deploy
@@ -23,7 +23,7 @@ Wheelbase
 ## * left 
 ## * right
 ## * Turn
-COB
+### COB
 ## * Displays Correct Flywheel Status
 ## * Correctly Counts Number of Lemons
 ## * Displays Climb Information
