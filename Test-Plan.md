@@ -1,4 +1,4 @@
-# FRC 623 Test Plan                    Date:  1/24             Release: 
+# FRC 623 Test Plan                    Date:  1/24             Release: v0.0.1
 ## 1 Setup
 ## Have operator of STOP (space bar) ready and at the keyboard
 ### Hardware
