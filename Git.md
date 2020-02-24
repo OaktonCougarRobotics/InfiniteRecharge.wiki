@@ -125,3 +125,12 @@ Tell the people around you in person that you have a new pull request ready to b
 If you get feedback that tells you to improve something, you should improve it and then ask again. Make sure to test the code after every addition. None of this is personal, we want you to both A) learn and B) submit the best possible code to our robot. Sure, your code may run, but why not make it better?
 
 We encorage every member to peer review code. Pull requests need at least 2 approved reveiws to be merged into master, and one of them must be a lead. I want everyone to review code, as it'll help your skills as a programmer and improve our codebase. Don't be afraid to ask "why did you do X instead of Y" - sometimes, that'll lead to us adopting Y instead of X because Y is better, or you'll learn more about X and Y and different design decisions in that conversation. 
+
+
+## Base Commits
+
+Every so often, the software team should come together to a single point.
+This should be a single commit on `master`, and at this point there is no code left unfinished in the git branch tree.
+Once we are here, we can preform whole-project refactors and other whole-codebase changes.
+It also lets us all branch off the same place, centering the project around a common origin,
+so no branches get horribly out of sync
